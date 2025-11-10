@@ -1,0 +1,10 @@
+[
+  {
+    "pattern": "(?i)riego.*(posadas|misiones)",
+    "answer": "Riego recomendado: por la mañana para reducir hongos. Tras lluvias, verificá drenaje; canteros elevados y mulching para disminuir encharcamientos."
+  },
+  {
+    "pattern": "(?i)ph.*suelo",
+    "answer": "Para hortalizas en Misiones: pH objetivo 5.5–6.5. Medí con tiras o medidor; si pH < 5.0, considerar dolomita con asesoramiento técnico."
+  }
+]
